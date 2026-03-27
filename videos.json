@@ -1,0 +1,296 @@
+[
+  {
+    "id": 1,
+    "title": "Dog Video 1",
+    "description": "Cute dog video 1",
+    "category": "dog",
+    "src": "assets/dog (1).mp4"
+  },
+  {
+    "id": 2,
+    "title": "Dog Video 2",
+    "description": "Cute dog video 2",
+    "category": "dog",
+    "src": "assets/dog (2).mp4"
+  },
+  {
+    "id": 3,
+    "title": "Dog Video 3",
+    "description": "Cute dog video 3",
+    "category": "dog",
+    "src": "assets/dog (3).mp4"
+  },
+  {
+    "id": 4,
+    "title": "Dog Video 4",
+    "description": "Cute dog video 4",
+    "category": "dog",
+    "src": "assets/dog (4).mp4"
+  },
+  {
+    "id": 5,
+    "title": "Dog Video 5",
+    "description": "Cute dog video 5",
+    "category": "dog",
+    "src": "assets/dog (5).mp4"
+  },
+  {
+    "id": 6,
+    "title": "Dog Video 6",
+    "description": "Cute dog video 6",
+    "category": "dog",
+    "src": "assets/dog (6).mp4"
+  },
+  {
+    "id": 7,
+    "title": "Dog Video 7",
+    "description": "Cute dog video 7",
+    "category": "dog",
+    "src": "assets/dog (7).mp4"
+  },
+  {
+    "id": 8,
+    "title": "Dog Video 8",
+    "description": "Cute dog video 8",
+    "category": "dog",
+    "src": "assets/dog (8).mp4"
+  },
+  {
+    "id": 9,
+    "title": "Dog Video 9",
+    "description": "Cute dog video 9",
+    "category": "dog",
+    "src": "assets/dog (9).mp4"
+  },
+  {
+    "id": 10,
+    "title": "Dog Video 10",
+    "description": "Cute dog video 10",
+    "category": "dog",
+    "src": "assets/dog (10).mp4"
+  },
+  {
+    "id": 11,
+    "title": "Dog Video 11",
+    "description": "Cute dog video 11",
+    "category": "dog",
+    "src": "assets/dog (11).mp4"
+  },
+  {
+    "id": 12,
+    "title": "Dog Video 12",
+    "description": "Cute dog video 12",
+    "category": "dog",
+    "src": "assets/dog (12).mp4"
+  },
+  {
+    "id": 13,
+    "title": "Dog Video 13",
+    "description": "Cute dog video 13",
+    "category": "dog",
+    "src": "assets/dog (13).mp4"
+  },
+  {
+    "id": 14,
+    "title": "Dog Video 14",
+    "description": "Cute dog video 14",
+    "category": "dog",
+    "src": "assets/dog (14).mp4"
+  },
+  {
+    "id": 15,
+    "title": "Dog Video 15",
+    "description": "Cute dog video 15",
+    "category": "dog",
+    "src": "assets/dog (15).mp4"
+  },
+  {
+    "id": 16,
+    "title": "Dog Video 16",
+    "description": "Cute dog video 16",
+    "category": "dog",
+    "src": "assets/dog (16).mp4"
+  },
+  {
+    "id": 17,
+    "title": "Dog Video 17",
+    "description": "Cute dog video 17",
+    "category": "dog",
+    "src": "assets/dog (17).mp4"
+  },
+  {
+    "id": 18,
+    "title": "Dog Video 18",
+    "description": "Cute dog video 18",
+    "category": "dog",
+    "src": "assets/dog (18).mp4"
+  },
+  {
+    "id": 19,
+    "title": "Dog Video 19",
+    "description": "Cute dog video 19",
+    "category": "dog",
+    "src": "assets/dog (19).mp4"
+  },
+  {
+    "id": 20,
+    "title": "Dog Video 20",
+    "description": "Cute dog video 20",
+    "category": "dog",
+    "src": "assets/dog (20).mp4"
+  },
+  {
+    "id": 21,
+    "title": "Dog Video 21",
+    "description": "Cute dog video 21",
+    "category": "dog",
+    "src": "assets/dog (21).mp4"
+  },
+  {
+    "id": 22,
+    "title": "Dog Video 22",
+    "description": "Cute dog video 22",
+    "category": "dog",
+    "src": "assets/dog (22).mp4"
+  },
+  {
+    "id": 23,
+    "title": "Dog Video 23",
+    "description": "Cute dog video 23",
+    "category": "dog",
+    "src": "assets/dog (23).mp4"
+  },
+  {
+    "id": 24,
+    "title": "Dog Video 24",
+    "description": "Cute dog video 24",
+    "category": "dog",
+    "src": "assets/dog (24).mp4"
+  },
+  {
+    "id": 25,
+    "title": "Dog Video 25",
+    "description": "Cute dog video 25",
+    "category": "dog",
+    "src": "assets/dog (25).mp4"
+  },
+  {
+    "id": 26,
+    "title": "Dog Video 26",
+    "description": "Cute dog video 26",
+    "category": "dog",
+    "src": "assets/dog (26).mp4"
+  },
+  {
+    "id": 27,
+    "title": "Dog Video 27",
+    "description": "Cute dog video 27",
+    "category": "dog",
+    "src": "assets/dog (27).mp4"
+  },
+  {
+    "id": 28,
+    "title": "Dog Video 28",
+    "description": "Cute dog video 28",
+    "category": "dog",
+    "src": "assets/dog (28).mp4"
+  },
+  {
+    "id": 29,
+    "title": "Dog Video 29",
+    "description": "Cute dog video 29",
+    "category": "dog",
+    "src": "assets/dog (29).mp4"
+  },
+  {
+    "id": 30,
+    "title": "Dog Video 30",
+    "description": "Cute dog video 30",
+    "category": "dog",
+    "src": "assets/dog (30).mp4"
+  },
+  {
+    "id": 31,
+    "title": "Dog Video 31",
+    "description": "Cute dog video 31",
+    "category": "dog",
+    "src": "assets/dog (31).mp4"
+  },
+  {
+    "id": 32,
+    "title": "Dog Video 32",
+    "description": "Cute dog video 32",
+    "category": "dog",
+    "src": "assets/dog (32).mp4"
+  },
+  {
+    "id": 33,
+    "title": "Dog Video 33",
+    "description": "Cute dog video 33",
+    "category": "dog",
+    "src": "assets/dog (33).mp4"
+  },
+  {
+    "id": 34,
+    "title": "Dog Video 34",
+    "description": "Cute dog video 34",
+    "category": "dog",
+    "src": "assets/dog (34).mp4"
+  },
+  {
+    "id": 35,
+    "title": "Dog Video 35",
+    "description": "Cute dog video 35",
+    "category": "dog",
+    "src": "assets/dog (35).mp4"
+  },
+  {
+    "id": 36,
+    "title": "Dog Video 36",
+    "description": "Cute dog video 36",
+    "category": "dog",
+    "src": "assets/dog (36).mp4"
+  },
+  {
+    "id": 37,
+    "title": "Dog Video 37",
+    "description": "Cute dog video 37",
+    "category": "dog",
+    "src": "assets/dog (37).mp4"
+  },
+  {
+    "id": 38,
+    "title": "Dog Video 38",
+    "description": "Cute dog video 38",
+    "category": "dog",
+    "src": "assets/dog (38).mp4"
+  },
+  {
+    "id": 39,
+    "title": "Dog Video 39",
+    "description": "Cute dog video 39",
+    "category": "dog",
+    "src": "assets/dog (39).mp4"
+  },
+  {
+    "id": 40,
+    "title": "Dog Video 40",
+    "description": "Cute dog video 40",
+    "category": "dog",
+    "src": "assets/dog (40).mp4"
+  },
+  {
+    "id": 41,
+    "title": "Toy Video",
+    "description": "Fun toy video",
+    "category": "other",
+    "src": "assets/other1.mp4"
+  },
+  {
+    "id": 42,
+    "title": "Cartoon Lights",
+    "description": "Colorful animation",
+    "category": "other",
+    "src": "assets/other2.mp4"
+  }
+]

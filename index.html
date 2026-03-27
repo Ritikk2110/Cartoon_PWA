@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+  />
+  <meta name="theme-color" content="#87CEEB" />
+  <title>Kids Fun Videos</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="loader" class="loader-screen">
+    <img src="assets/loader.gif" alt="Loading..." class="loader-img" />
+    <p>Loading fun videos...</p>
+  </div>
+
+  <main id="app" class="app hidden">
+    <!-- Home Screen -->
+    <section id="homeScreen" class="screen home-screen active">
+      <div class="background-bubbles"></div>
+
+      <div class="home-content">
+        <h1 class="title">🎉 Fun Video Time!</h1>
+        <p class="subtitle">Pick what you want to watch</p>
+
+        <div class="cta-group">
+          <button class="cta-btn dog-btn" data-category="dog">
+            <span class="emoji">🐶</span>
+            <span>Dog Videos</span>
+          </button>
+
+          <button class="cta-btn other-btn" data-category="other">
+            <span class="emoji">🎥</span>
+            <span>Other Videos</span>
+          </button>
+        </div>
+
+        <button id="installBtn" class="install-btn hidden">📲 Install App</button>
+      </div>
+    </section>
+
+    <!-- Video Screen -->
+    <section id="videoScreen" class="screen video-screen">
+      <div class="top-bar">
+        <button id="backBtn" class="nav-btn">⬅ Back</button>
+        <div class="category-title" id="categoryTitle">Videos</div>
+        <button id="parentBtn" class="nav-btn">🔒</button>
+      </div>
+
+      <div id="videoFeed" class="video-feed"></div>
+
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-card">
+          <h2>No videos here yet 😺</h2>
+          <p>Try another category!</p>
+          <button id="goHomeBtn" class="cta-btn small">Go Home</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="clickSound" src="assets/click.mp3" preload="auto"></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>

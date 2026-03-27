@@ -1,0 +1,390 @@
+:root {
+  --yellow: #ffe066;
+  --sky: #87ceeb;
+  --pink: #ffb6c1;
+  --green: #98fb98;
+  --purple: #a78bfa;
+  --white: #ffffff;
+  --dark: #243047;
+  --shadow: 0 10px 25px rgba(0,0,0,0.15);
+  --radius: 28px;
+  --transition: 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+  background: linear-gradient(180deg, var(--sky), var(--pink));
+}
+
+body {
+  color: var(--dark);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.app {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.screen {
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+/* Loader */
+.loader-screen {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(180deg, var(--yellow), var(--pink));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.loader-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 16px;
+}
+
+.loader-screen p {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* Home */
+.home-screen {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--yellow), var(--sky), var(--pink), var(--green));
+}
+
+.background-bubbles::before,
+.background-bubbles::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.25;
+  animation: floatBubble 8s infinite ease-in-out;
+}
+
+.background-bubbles::before {
+  width: 220px;
+  height: 220px;
+  background: white;
+  top: 8%;
+  left: -40px;
+}
+
+.background-bubbles::after {
+  width: 180px;
+  height: 180px;
+  background: #fff5;
+  bottom: 10%;
+  right: -30px;
+}
+
+.home-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  padding: 24px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.4rem;
+  margin-bottom: 12px;
+  color: var(--dark);
+  text-shadow: 2px 2px 0 #fff;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 28px;
+}
+
+.cta-group {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cta-btn {
+  border: none;
+  border-radius: var(--radius);
+  padding: 22px 20px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.cta-btn:hover,
+.cta-btn:active {
+  transform: scale(1.05);
+  filter: brightness(1.03);
+}
+
+.cta-btn .emoji {
+  font-size: 2rem;
+}
+
+.dog-btn {
+  background: var(--yellow);
+  color: var(--dark);
+  animation: bounceSoft 2s infinite;
+}
+
+.other-btn {
+  background: var(--green);
+  color: var(--dark);
+  animation: bounceSoft 2.4s infinite;
+}
+
+.install-btn {
+  margin-top: 24px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 18px;
+  background: var(--purple);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  box-shadow: var(--shadow);
+}
+
+/* Video Screen */
+.video-screen {
+  position: relative;
+  background: #000;
+  color: white;
+}
+
+.top-bar {
+  position: absolute;
+  top: env(safe-area-inset-top, 10px);
+  left: 0;
+  right: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 14px 8px;
+}
+
+.nav-btn {
+  border: none;
+  background: rgba(255,255,255,0.18);
+  color: white;
+  padding: 10px 14px;
+  border-radius: 16px;
+  font-size: 1rem;
+  backdrop-filter: blur(8px);
+}
+
+.category-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+.video-feed {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.video-card {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  background: #000;
+}
+
+.video-card.active {
+  display: block;
+}
+
+.video-el {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #000;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(0,0,0,0.12) 0%, rgba(0,0,0,0.06) 40%, rgba(0,0,0,0.45) 100%);
+}
+
+.video-info {
+  position: absolute;
+  left: 14px;
+  bottom: 30px;
+  color: white;
+  z-index: 3;
+  max-width: calc(100% - 100px);
+}
+
+.video-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.video-desc {
+  font-size: 0.95rem;
+  opacity: 0.95;
+}
+
+.video-actions {
+  position: absolute;
+  right: 14px;
+  bottom: 40px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.action-btn {
+  width: 58px;
+  height: 58px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  font-size: 1.4rem;
+  backdrop-filter: blur(8px);
+  box-shadow: var(--shadow);
+}
+
+.action-btn.like.active {
+  animation: popHeart 0.4s ease;
+  background: rgba(255, 105, 180, 0.8);
+}
+
+.hint {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  color: white;
+  background: rgba(0,0,0,0.35);
+  padding: 12px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.hint.show {
+  opacity: 1;
+}
+
+.empty-state {
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(180deg, var(--sky), var(--pink));
+}
+
+.empty-card {
+  background: white;
+  color: var(--dark);
+  border-radius: 24px;
+  padding: 28px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.small {
+  margin-top: 16px;
+  font-size: 1.1rem;
+  padding: 16px 22px;
+}
+
+/* Animations */
+@keyframes bounceSoft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes floatBubble {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(25px); }
+}
+
+@keyframes popHeart {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 3rem;
+  }
+
+  .subtitle {
+    font-size: 1.4rem;
+  }
+
+  .cta-group {
+    max-width: 500px;
+  }
+
+  .cta-btn {
+    font-size: 1.8rem;
+  }
+
+  .video-el {
+    object-fit: contain;
+    background: #000;
+  }
+}
